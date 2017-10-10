@@ -1,3 +1,4 @@
 * [[Home|Home]]
 * [[Blog|Blog]]
-** [[2017.10.10 Dynamic HTML and react|2017.10.10-Dynamic-HTML-and-react-mdl-won't-work-together]]
+** 2017.10
+*** [[Dynamic HTML and react|2017.10.10-Dynamic-HTML-and-react-mdl-won't-work-together]]
