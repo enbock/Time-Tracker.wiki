@@ -8,3 +8,4 @@ Welcome to the Time-Tracker wiki!
 * https://dragablz.net/2015/07/14/react-js-and-material-design-lite/
 * https://getmdl.io/components/index.html
 * https://medium.com/@daveford/react-router-alternative-switch-acd7961f08db
+* https://github.com/material-components/material-components-web/blob/master/packages/mdc-snackbar/foundation.js
