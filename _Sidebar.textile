@@ -1,4 +1,6 @@
 * [[Home|Home]]
 * [[Blog|Blog]]
 ** 2017.10
+*** [[Simple Routing|2017.10.12-Routing]]
+*** [[MDL or MDC?|2017.10.11-MDL-or-MDC]]
 *** [[Dynamic HTML and react|2017.10.10-Dynamic-HTML-and-react-mdl-won't-work-together]]
