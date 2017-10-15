@@ -12,6 +12,6 @@ Welcome to the Time-Tracker wiki!
 * https://github.com/material-components/material-components-web/blob/master/packages/mdc-snackbar/foundation.js
 
 # MDC media
-Desktop: `@media (min-width: 840px)`
-Tablet: `@media (min-width: 480px) and (max-width: 839px)`
-Phone: `@media (max-width: 479px)`
+* Desktop: `@media (min-width: 840px)`
+* Tablet: `@media (min-width: 480px) and (max-width: 839px)`
+* Phone: `@media (max-width: 479px)`
