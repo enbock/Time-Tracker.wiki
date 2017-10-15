@@ -10,3 +10,8 @@ Welcome to the Time-Tracker wiki!
 * https://medium.com/@daveford/react-router-alternative-switch-acd7961f08db
 * https://material.io/components/web/
 * https://github.com/material-components/material-components-web/blob/master/packages/mdc-snackbar/foundation.js
+
+# MDC media
+Desktop: `@media (min-width: 840px)`
+Tablet: `@media (min-width: 480px) and (max-width: 839px)`
+Phone: `@media (max-width: 479px)`
