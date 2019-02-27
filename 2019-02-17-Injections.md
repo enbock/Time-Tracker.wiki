@@ -30,10 +30,9 @@ Maybe is would maybe much cooler to have a finish menu to place it, by taking th
         {this.props.mainMenu}
 ```
 In that way, we kick out the responsibility to passing the language manager from the `Application`.    
-The take over the "injection" which we can simple place in the `index.js` of the application. That will grow over the time and maybe moved into a extra file.
+To take over the "injection", we can simple place in the `index.js` of the application. That will grow over the time and maybe moved into a extra file.
 
-But the usage seems here like follow code:
-
+But the usage seems more or less like follow code:
 ```es6
 
 const languageManager = new LanguageManager();
