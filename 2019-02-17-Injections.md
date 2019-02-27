@@ -25,12 +25,11 @@ Also the current usage seems not so nice:
 ```
 Here we need to passing through the "injection", like the language manager to the menu.
 
-Maybe is would maybe much cooler to have a finish menu to place by taking the injected main menu via props:
+Maybe is would maybe much cooler to have a finish menu to place it, by taking the injected main menu via props:
 ```jsx
         {this.props.mainMenu}
 ```
-
-In that way, we kick out the responsibility to passing the language manager to the main menu.    
+In that way, we kick out the responsibility to passing the language manager from the `Application`.    
 The take over the "injection" which we can simple place in the `index.js` of the application. That will grow over the time and maybe moved into a extra file.
 
 But the usage seems here like follow code:
