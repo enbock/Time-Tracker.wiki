@@ -1,7 +1,7 @@
 ## Making Enchilada
 ![Enchilada](https://raw.githubusercontent.com/enbock/Time-Tracker/develop/doc/assets/UncleBobMartinEnchilada.png)
 
-Robert C. Martin, the author of the Clean Code and Clean Architecture books, gave a the principle to do TDD(in a practical way). For it have made over the years many presentations like:
+Robert C. Martin, the author of the Clean Code and Clean Architecture books, gave a the principle to do TDD(in a practical way). He have made over the years many presentations like:
 * https://www.youtube.com/watch?v=o_TH-Y78tt4
 * https://www.youtube.com/watch?v=HhNIttd87xs
 
