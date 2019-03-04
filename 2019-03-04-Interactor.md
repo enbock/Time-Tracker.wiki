@@ -5,7 +5,7 @@ Robert C. Martin, the author of the Clean Code and Clean Architecture books, gav
 * https://www.youtube.com/watch?v=o_TH-Y78tt4
 * https://www.youtube.com/watch?v=HhNIttd87xs
 
-In the 2nd video a saw the first time that pattern and smiled alot about "[Enchilada](https://youtu.be/HhNIttd87xs?t=3927)". Since that is all cool architected stuff "Enchilada" for me.
+In the 2nd video I saw the first time that pattern and smiled alot about "[Enchilada](https://youtu.be/HhNIttd87xs?t=3927)". Since that is all cool architected stuff "Enchilada" for me.
 
 ### The first steps
 Ok, so how we can use it now in that small experimental project?    
