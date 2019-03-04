@@ -15,8 +15,8 @@ At this point I what to start with some *Interactors*. Of course the cases are r
 * Change Language
 
 What is business wise to do?
-# Is theme/language already selected, when do nothing.
-# Tell the manager the new choice.
+1. Is theme/language already selected, when do nothing.
+1. Tell the manager the new choice.
 
 For the first steps, we want ignore the *View Model* and the *Presenter*. Also instead of *Entity Gateway* I'll use the Manager directly. We come later back to that points.
 
