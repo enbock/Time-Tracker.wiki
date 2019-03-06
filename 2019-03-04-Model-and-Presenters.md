@@ -1,0 +1,37 @@
+## Making Enchilada
+![Enchilada](https://raw.githubusercontent.com/enbock/Time-Tracker/develop/doc/assets/UncleBobMartinEnchilada.png)
+
+After we now our first "mini" interactor, will it be time to decouple
+the next element.    
+The next part in your Enchilada receipt is...
+
+### The view
+This time is it the **view** part. The `Settings.html.tpl` contains
+currently:
+```jsx
+    <li
+            class="mdc-list-item"
+            role="option"
+            id="google"
+            tabIndex="0"
+            {...(this.props.themesManager.activeTheme === 'google' ? {'aria-selected':'true'} : {})}
+    >
+```
+The template "knows" the `Themes Manager`. That we want now to change.
+
+**Goal of the view split:**    
+I want make the **view** "stupid" and the **view** should not "know"
+which architecture is behind.
+
+Target code will be like:
+```jsx
+    <li
+            class="mdc-list-item"
+            role="option"
+            id="google"
+            tabIndex="0"
+            {...(this.view.activeTheme === 'google' ? {'aria-selected':'true'} : {})}
+    >
+```
+Yes it is a very tiny step from `this.props.themesManager.activeTheme`
+to `this.view.activeTheme`. But the effect will move hills.
