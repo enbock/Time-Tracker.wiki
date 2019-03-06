@@ -51,6 +51,11 @@ properties in view, which are obsolete must be removed.
 So far I interpret the recipe correctly, is the **view** and the 
 **presenter** bound to the case.
 
+Should the **presenter** create the **view model**. Here I'm not sure.
+But if we say, that the view and presenter bound to case(better view
+case), than I don't see yet, why it should been created outside.    
+So let's experiment and let create the **view model** by **presenter**.
+
 [¹]: Thanks to the colleges of [Valiton](https://www.valiton.com/)
      for that word in this case.
 
