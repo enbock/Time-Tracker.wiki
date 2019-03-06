@@ -1,8 +1,8 @@
 ## Making Enchilada
 ![Enchilada](https://raw.githubusercontent.com/enbock/Time-Tracker/develop/doc/assets/UncleBobMartinEnchilada.png)
 
-After we now our first "mini" interactor, will it be time to decouple
-the next element.    
+After we introduced our first "mini" interactor, will it be time to 
+decouple the next element.    
 The next part in your Enchilada receipt is...
 
 ### The view
