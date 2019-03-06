@@ -57,6 +57,15 @@ case(better view case), than I don't see yet, why it should been created
 outside.    
 So let's experiment and let create the **view model** by **presenter**.
 
+#### Translations
+What about translations? Are labels and other language stuff kind of
+view data?     
+The next experiment: Let's say **yes**! That lead into the effect,
+that the `Language Translator` will not anymore configured by the
+component itself. Now it will be injected into the **presenter**.
+(Is the to crazy?;) 
+
+
 [¹]: Thanks to the colleges of [Valiton](https://www.valiton.com/)
      for that word in this case.
 
