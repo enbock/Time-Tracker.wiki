@@ -43,9 +43,9 @@ But wait! "Who" will fill the view with the data?
 Here comes the ...
 
 ### Presenter
-The **presenter** to aggregates[¹] all 
-values which the view will need.    
-*Maintenance notice:* Add only value, which real will be need. All 
+The **presenter** aggregates[¹] all values which the view will need.
+
+*Maintenance notice:* Add only values, which real will be need. All 
 properties in view, which are obsolete must be removed.
 
 So far I interpret the recipe correctly, is the **view** and the 
