@@ -95,9 +95,7 @@ and the translation is cleared now:
     lang:
       title: Select Language
       german: German
-      de_DE: German
       english: English
-      en_US: English
 ```
 
 ## Finally
