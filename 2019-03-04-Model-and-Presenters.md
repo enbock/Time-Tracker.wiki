@@ -35,3 +35,22 @@ Target code will be like:
 ```
 Yes it is a very tiny step from `this.props.themesManager.activeTheme`
 to `this.view.activeTheme`. But the effect will move hills.
+
+The **view model**(this.view) will be an *Open Object*. So its just a 
+collection of properties, which the template can use.
+
+But wait! "Who" will fill the view with the data?    
+Here comes the ...
+
+### Presenter
+The **presenter** to aggregates[¹] all 
+values which the view will need.    
+*Maintenance notice:* Add only value, which real will be need. All 
+properties in view, which are obsolete must be removed.
+
+So far I interpret the recipe correctly, is the **view** and the 
+**presenter** bound to the case.
+
+[¹]: Thanks to the colleges of [Valiton](https://www.valiton.com/)
+     for that word in this case.
+
