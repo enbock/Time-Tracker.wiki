@@ -23,3 +23,8 @@ For the first steps, we want ignore the *View Model* and the *Presenter*. Also i
 What I want to archive?     
 Each work need a goal. We will not just "do like R. C. Martin says". We want to understand. So the target this time, will be, that the interaction between _Managers_ and "_Controller_"(still the View isolation stay missing) will be cutted by the interactor.      
 That allow an more easy change on the managers without coupled to the controlling area, like currently.
+
+### Edit 2019 03 06 
+As I realized, just randomly, is the constructor of the `Settings` just each page enter called. So even if I create the
+component in the project `index.js`, it seems that the real create first happened, if the component displayed/needed.      
+So I don't need to care about having to much "view" objects in the injection area ;-)
