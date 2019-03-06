@@ -63,7 +63,7 @@ view data?
 The next experiment: Let's say **yes**! That lead into the effect,
 that the `Language Translator` will not anymore configured by the
 component itself. Now it will be injected into the **presenter**.
-(Is the to crazy?;)
+(Is that to crazy?;)
 
 **Edit:**    
 While implementation I can confirm, that I was able to remove some workarounds
