@@ -63,8 +63,49 @@ view data?
 The next experiment: Let's say **yes**! That lead into the effect,
 that the `Language Translator` will not anymore configured by the
 component itself. Now it will be injected into the **presenter**.
-(Is the to crazy?;) 
+(Is the to crazy?;)
 
+**Edit:**    
+While implementation I can confirm, that I was able to remove some workarounds
+in the language files.     
+The language selection lead into the value `de_DE`. But my selection identifier
+is `german`. So the language file lead into a double translation:
+```yaml
+  selection:
+    lang:
+      title: Select Language
+      german: German
+      de_DE: German
+      english: English
+      en_US: English
+```
+Now took the **presenter** that duplication into:
+```javascript
+    view.labels = {
+      languageSelectionTitle: this.translator.translate('settingBox.selection.lang.title'),
+      german: this.translator.translate('settingBox.selection.lang.german'),
+      english: this.translator.translate('settingBox.selection.lang.english'),
+      de_DE: this.translator.translate('settingBox.selection.lang.german'),
+      en_US: this.translator.translate('settingBox.selection.lang.english')
+    };
+```
+and the translation is cleared now:
+```yaml
+  selection:
+    lang:
+      title: Select Language
+      german: German
+      de_DE: German
+      english: English
+      en_US: English
+```
+
+## Finally
+We decoupling now language translations and other view values from the
+component. What we lost now, is the actualization, after the language or color
+change.
+
+That will be a future blog page about spread global affecting data. 
 
 [¹]: Thanks to the colleges of [Valiton](https://www.valiton.com/)
      for that word in this case.
