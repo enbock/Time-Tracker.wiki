@@ -2,7 +2,7 @@
 * [[Blog|Blog]]
 ** 2019.03
 *** [[State and Storage|2019-03-15-State-and-Storage]]
-*** [[State and Storage|2019-03-15-Synchronicity]]
+*** [[Synchronicity?|2019-03-15-Synchronicity]]
 *** [[View Model and Presenter|2019-03-04-Model-and-Presenters]]
 ** 2019.03
 *** [[Interactors|2019-03-04-Interactor]]
