@@ -1,5 +1,5 @@
 ## Making Enchilada
-![Enchilada](https://raw.githubusercontent.com/enbock/Time-Tracker/develop/doc/assets/UncleBobMartinEnchilada.png)
+![Enchilada](assets/clear-architecture.jpg)
 
 After we introduced our first "mini" interactor, will it be time to 
 decouple the next element.    
