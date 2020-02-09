@@ -1,5 +1,7 @@
 * [[Home|Home]]
 * [[Blog|Blog]]
+** 2020.02
+*** [[Difficult finding responsibilities|2020-02-09-Responsibilities]]
 ** 2020.01
 *** [[New decade and new start|2020-01-31-New-Start]]
 ** 2019.04
