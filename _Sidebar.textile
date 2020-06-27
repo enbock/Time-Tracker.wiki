@@ -1,5 +1,7 @@
 * [[Home|Home]]
 * [[Blog|Blog]]
+** 2020.08
+*** [[Make code reusable|2020-06-27-Extraction-Day]]
 ** 2020.02
 *** [[Difficult finding responsibilities|2020-02-09-Responsibilities]]
 ** 2020.01
