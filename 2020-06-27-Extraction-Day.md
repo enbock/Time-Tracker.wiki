@@ -15,15 +15,13 @@ place outside of other core responsibilities.
 In this Time-Tracker project was that also happened.
 Now, after some time, I start to clean the project and moved the code
 out into new projects:
-* [State Value Observer] - a most as primitive redux.
-* [Simple Storage] - Just a handler for Storage API usage.
-* [Application Router] - Just a simple router to switch pages by using
-                         History API.
+* [State Value Observer](https://github.com/enbock/State-Value-Observer) - 
+  a most as primitive redux.
+* [Simple Storage](https://github.com/enbock/Simple-Storage) -
+  Just a handler for Storage API usage.
+* [Application Router](https://github.com/enbock/Application-Router) - 
+  Just a simple router to switch pages by using History API.
 
 That "micro" projects have now atomic responsibility. That mean, the whole
 project has one technical responsibility. This will *protect* the project
 before exploding of complexity.
-
-[State Value Observer]:(https://github.com/enbock/State-Value-Observer)
-[Simple Storage]:(https://github.com/enbock/Simple-Storage)
-[Application Router]:(https://github.com/enbock/Application-Router)
