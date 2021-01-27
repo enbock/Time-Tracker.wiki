@@ -1,5 +1,7 @@
 * [[Home|Home]]
 * [[Blog|Blog]]
+** 2021.01
+*** [[Insights of testing|2021-01-12-Insights-of-testing]]
 ** 2020.08
 *** [[Make code reusable|2020-06-27-Extraction-Day]]
 ** 2020.02
