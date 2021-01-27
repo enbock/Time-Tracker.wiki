@@ -1,4 +1,3 @@
-# 2021-01-12 Insights of testing
 ## Mock a react component
 By mocking of React Components, we have multiply options to do so.
 
