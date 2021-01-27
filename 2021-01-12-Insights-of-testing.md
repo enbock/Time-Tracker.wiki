@@ -96,3 +96,8 @@ Now is it more easy to rember, how to create an mock implementation:
 ```
 
 Maybe it seems complecated, but now I can to inside the render-Implementation, what ever needed, inclusive interact with testing code, while building the testing output.
+
+## Appendix
+Where I need somethings like this?
+
+The case is happend for component, which a manage by any kind of react router, or for the first Component of the application.
